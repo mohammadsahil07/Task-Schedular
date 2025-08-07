@@ -1,0 +1,117 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f0f8ff, #e6e6fa);
+  padding: 2rem;
+  margin: 0;
+}
+
+.heading {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #4b0082;
+  margin-bottom: 1.5rem;
+}
+
+.container{
+    justify-self: center;
+}
+
+.label {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-right: 10px;
+  color: #222222;
+}
+
+.input {
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  width: 250px;
+  margin-right: 10px;
+  transition: border-color 0.3s ease;
+}
+
+.input:focus {
+  border-color: #4b0082;
+  outline: none;
+}
+
+.addButton {
+  background-color: #4b0082;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.addButton:hover {
+  background-color: #5e17eb;
+}
+
+ol {
+  margin-top: 2rem;
+  padding-left: 2rem;
+}
+
+.List {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.List span {
+  display: flex;
+  gap: 8px;
+}
+
+.removeButton,
+.upButton,
+.downButton {
+  border: none;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.removeButton {
+  background-color: #dc143c;
+  color: white;
+}
+
+.removeButton:hover {
+  background-color: #e63b58;
+  transform: scale(1.05);
+}
+
+.upButton {
+  background-color: #20b2aa;
+  color: white;
+}
+
+.upButton:hover {
+  background-color: #2ec4b6;
+  transform: scale(1.05);
+}
+
+.downButton {
+  background-color: #ffa500;
+  color: white;
+}
+
+.downButton:hover {
+  background-color: #ffb733;
+  transform: scale(1.05);
+}
